@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامج العمرة والحج بدون قرعة للجزارين والعمال</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="container">
+            <h1>فرصة العمر لأداء العمرة والحج بدون قرعة <span class="flag">🇸🇦</span></h1>
+            <h2>مخصصة للجزارين ومساعديهم والعمال</h2>
+            <p class="hero-description">
+                شارك الآن في برنامج مخصص للمشتغلين في مهنة الجزارة والعمال الراغبين في أداء مناسك العمرة أو الحج بدون قرعة.
+                استمتع بخدمات شاملة تشمل التأشيرة، السكن، النقل، والمرافقة الميدانية بأسعار تنافسية.
+            </p>
+            <a href="#registration" class="cta-button">سجل الآن <i class="fab fa-whatsapp"></i></a>
+        </div>
+    </header>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="container">
+            <h2 class="section-title">الأسعار المميزة</h2>
+            <div class="pricing-cards">
+                <div class="price-card">
+                    <h3>الجزار</h3>
+                    <div class="price" id="butcher-price">20,000 درهم</div>
+                    <ul>
+                        <li>تأشيرة العمرة أو الحج</li>
+                        <li>سكن فندقي فاخر</li>
+                        <li>مواصلات مكوكية</li>
+                        <li>مرشد سياحي</li>
+                    </ul>
+                </div>
+                <div class="price-card featured">
+                    <h3>مساعد الجزار</h3>
+                    <div class="price" id="assistant-price">17,000 درهم</div>
+                    <ul>
+                        <li>تأشيرة العمرة أو الحج</li>
+                        <li>سكن فندقي مريح</li>
+                        <li>مواصلات مكوكية</li>
+                        <li>دعم طوال الرحلة</li>
+                    </ul>
+                </div>
+                <div class="price-card">
+                    <h3>العامل</h3>
+                    <div class="price" id="worker-price">15,000 درهم</div>
+                    <ul>
+                        <li>تأشيرة العمرة أو الحج</li>
+                        <li>سكن مريح</li>
+                        <li>مواصلات مكوكية</li>
+                        <li>دعم أساسي</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="registration" id="registration">
+        <div class="container">
+            <h2 class="section-title">سجل الآن واحجز مكانك</h2>
+            <div class="form-container">
+                <form id="umrahForm">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age">العمر</label>
+                        <input type="number" id="age" name="age" min="18" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">اختر فئتك</label>
+                        <select id="category" name="category" required>
+                            <option value="">-- اختر الفئة --</option>
+                            <option value="جزار">جزار (20,000 درهم)</option>
+                            <option value="مساعد جزار">مساعد جزار (17,000 درهم)</option>
+                            <option value="عامل">عامل (15,000 درهم)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="submit-btn">
+                            إرسال الطلب <i class="fab fa-whatsapp"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">الأسئلة الشائعة</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">ما هي مدة البرنامج؟</button>
+                    <div class="faq-answer">
+                        <p>مدة برنامج العمرة 10 أيام، بينما يستغرق برنامج الحج حوالي 15 يومًا.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">ما هي المستندات المطلوبة؟</button>
+                    <div class="faq-answer">
+                        <p>جواز سفر ساري المفعول، شهادة تلقي اللقاح، وصور شخصية.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">هل يمكنني اصطحاب العائلة؟</button>
+                    <div class="faq-answer">
+                        <p>نعم، يمكننا ترتيب برامج خاصة للعائلات بأسعار خاصة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 جميع الحقوق محفوظة | برنامج العمرة والحج للجزارين والعمال</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
